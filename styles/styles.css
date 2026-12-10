@@ -1,7 +1,7 @@
-/************* your name: 
+/************* your name: Maple
 
 INSTRUCTIONS:
-Comments starting with TO-DO have been included in this file to describe the needed styling: please translate these to the appropriate CSS declarations. 
+Comments starting with TO-DO have been included in this file to describe the needed styling: please translate these to the appropriate CSS declarations.
 
 Comments starting with TO-DO may be left in for reference or removed entirely: all other comments should be left as-is for ease of review.
 
@@ -13,7 +13,6 @@ You are discouraged from changing any provided CSS.
 
 */
 
-
 /************* site defaults *************/
 body {
     width: 950px;
@@ -23,14 +22,10 @@ body {
 }
 
 /* TO DO: all elements with the .flex class applied are to be made into flex-box containers. */
+
 .flex {
     display: flex;
 }
-
-main {
-    margin-top: 25px;
-}
-
 
 /************* site-wide text styling *************/
 
@@ -41,19 +36,20 @@ main {
     - any element with the .fake-button class will have a background colour of mustard yellow (see colour palette above), be center aligned, with a line-height of 3 and a solid black border that is 1px wide.
     - all anchors will have the underline removed and be black in colour. all anchors in the main and footer sections will be underlined in their hover-state.
     - the hover-state of .fake-button and .blue-hover elements will:
-        - add an underline, 
+        - add an underline,
         - set the background-colour to cornflower blue (see colour palette above),
-        - change the text colour to white, and 
+        - change the text colour to white, and
         - change the cursor to pointer.
 */
+
 h1 {
     font-size: 48px;
     text-align: center;
 }
 
 h2 {
-    font-size: 36px;
     margin-bottom: 12px;
+    font-size: 36px;
 }
 
 .large-text {
@@ -61,15 +57,15 @@ h2 {
 }
 
 .fake-button {
-    background-color: #E5AF42;
-    text-align: center;
-    line-height: 3;
     border: 1px solid black;
+    background-color: #E5AF42;
+    line-height: 3;
+    text-align: center;
 }
 
 a {
-    text-decoration: none;
     color: black;
+    text-decoration: none;
 }
 
 main a:hover,
@@ -79,12 +75,11 @@ footer a:hover {
 
 .fake-button:hover,
 .blue-hover:hover {
-    text-decoration: underline;
     background-color: #4278e5;
     color: white;
+    text-decoration: underline;
     cursor: pointer;
 }
-
 
 /************* header/footer styling *************/
 
@@ -95,6 +90,7 @@ footer a:hover {
     - there will be 25px of space between the header and main, and 50px of space between main and footer.
     - the footer will be 60px tall, have a font-weight of 200, and the text within will be centered vertically and horizontally.
 */
+
 header,
 footer {
     background-color: #E5AF42;
@@ -102,11 +98,12 @@ footer {
 
 header {
     height: 150px;
+    margin-bottom: 25px;
 }
 
 header a {
-    height: 150px;
     align-items: center;
+    height: 100%;
 }
 
 header img {
@@ -116,40 +113,31 @@ header img {
 }
 
 header h1 {
-    flex-grow: 1;
+    flex: 1;
+}
+
+main {
+    margin-bottom: 50px;
 }
 
 footer {
-    height: 60px;
-    margin-top: 50px;
-    font-weight: 200;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    text-align: center;
+    align-items: center;
+    height: 60px;
+    font-weight: 200;
 }
-
 
 /************* index page *************/
 
-/* TO-DO: 
+/* TO-DO:
     - this is a 2-column layout: text on the left, and an image on the right. The image will be 300px wide, with 25px between it and the text column, which takes up the remaining space. The image will also have 50px of space below.
     - the h2 on this page will have a line-height equal to the font size.
     - each paragraph on this page will have 12px of space beneath it.
     - each fake-button on this page will be 250px wide with 150px of space between them.
     - the pair of fake-buttons will be centered on the page. HINT: can calculate the required margin to make them appear to be centered.
 */
-.index .about-us {
-    flex: 1;
-}
-
-.index img {
-    width: 300px;
-    height: auto;
-    align-self: flex-start;
-    margin-left: 25px;
-    margin-bottom: 50px;
-}
 
 .index h2 {
     line-height: 1;
@@ -159,12 +147,21 @@ footer {
     margin-bottom: 12px;
 }
 
-/* 950px page - (2 x 250px buttons) - 150px between = 300px, so 150px is left over on each side of the pair. A 150px left margin on each button gives 150px at the left edge and 150px between them, which leaves 150px on the right. */
+.index .about-us {
+    flex: 1;
+}
+
+.index img {
+    width: 300px;
+    margin-left: 25px;
+    margin-bottom: 50px;
+}
+
+/* (950px page - 2 buttons of 250px - 150px gap) / 2 = 150px, used as the left margin of each button */
 .index .fake-button {
     width: 250px;
     margin-left: 150px;
 }
-
 
 /************* bookings page *************/
 
@@ -179,10 +176,10 @@ footer {
     - all items within the page will be centered within their available space.
 
 */
+
 .booking-page {
     width: 600px;
-    margin-left: auto;
-    margin-right: auto;
+    margin: 0 auto 50px;
     font-size: 18px;
     text-align: center;
 }
@@ -192,7 +189,6 @@ footer {
     margin-bottom: 12px;
 }
 
-/* 10px on each side of every list item gives 20px of space between them */
 .day-selector li {
     width: 60px;
     margin: 0 10px;
@@ -212,7 +208,7 @@ footer {
     margin-bottom: 12px;
 }
 
-.booking-page .fake-button {
+#clear-button {
     width: 200px;
     margin: 0 auto;
 }
@@ -220,7 +216,6 @@ footer {
 .clicked {
     background-color: #E5AF42;
 }
-
 
 /************* contact page *************/
 /* TO DO:
@@ -230,12 +225,12 @@ footer {
     - all form input, textarea, and and button elements will have the same font as the rest of the page, a line-height of 24px, a font-size of 16px, and the same border as other buttons on the site. There will be 24px of space below each of these elements.
     - the edges of the button will line up exactly with the text-area element. HINT: time for some math!
 */
+
 .contact {
     height: 420px;
     text-align: center;
 }
 
-/* 150px label + 24px space + 300px input = 474px wide, centered on the page */
 .contact form {
     width: 474px;
     margin: 0 auto;
@@ -247,24 +242,28 @@ footer {
     text-align: right;
 }
 
-.contact textarea {
-    height: 150px;
-}
-
 .contact input,
 .contact textarea,
 .contact button {
     box-sizing: border-box;
-    width: 300px;
-    font-family: 'Montserrat', sans-serif;
-    line-height: 24px;
-    font-size: 16px;
-    border: 1px solid black;
     margin-bottom: 24px;
+    border: 1px solid black;
+    font-family: inherit;
+    font-size: 16px;
+    line-height: 24px;
 }
 
-/* the button starts where the inputs start: 150px label + 24px space = 174px */
+.contact input,
+.contact textarea {
+    width: 300px;
+}
+
+.contact textarea {
+    height: 150px;
+}
+
+/* label column (150px) + gap (24px) pushes the button flush with the text area */
 .contact button {
-    display: block;
+    width: 300px;
     margin-left: 174px;
 }
